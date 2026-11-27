@@ -1,12 +1,12 @@
 # 넘버리 — 숫자 랜덤 이름 변경 앱
 
-**[Android APK 다운로드](https://github.com/glasscola/numberly/releases/download/v1.1.0/numberly-android-v1.1.apk)** · **[다운로드 페이지](https://github.com/glasscola/numberly/releases/tag/v1.1.0)** · **[캡처 사진 ZIP](https://github.com/glasscola/numberly/releases/download/v1.1.0/numberly-screenshots-v1.1.zip)**
+**[넘버리 v4 Android 다운로드](https://github.com/glasscola/numberly/releases/tag/v4)** · [v1.1 화면 캡처 ZIP](https://github.com/glasscola/numberly/releases/download/v1.1.0/numberly-screenshots-v1.1.zip)
 
 APK 하나만 안드로이드 휴대폰에 다운로드해 설치하면 됩니다. 소스 코드 ZIP은 앱 수정 및 개발용이며 설치에 필요하지 않습니다. iPhone 설치 파일은 제공하지 않습니다.
 
 ## 화면 캡처
 
-최신 1.1 UI를 **웹 미리보기에서 샘플 데이터로 캡처**한 이미지입니다. 실제 휴대폰에서 촬영한 화면은 아닙니다.
+v1.1 화면을 **웹 미리보기에서 샘플 데이터로 캡처**한 이미지입니다.
 
 | 파일 선택 | 10자리 설정 | 변경 전 미리보기 |
 | --- | --- | --- |
@@ -15,6 +15,13 @@ APK 하나만 안드로이드 휴대폰에 다운로드해 설치하면 됩니�
 [개별 이미지 폴더](docs/screenshots)에서 사진을 볼 수 있고, 다운로드 페이지의 캡처 사진 ZIP으로 세 장을 함께 받을 수 있습니다.
 
 폴더를 선택하고 사진, 일반 파일, 하위 폴더의 이름을 1~10자리 숫자로 변경하는 한국어 모바일 앱입니다. Android 및 iPhone 네이티브 프로젝트가 포함되어 있습니다.
+
+## v4 변경 사항
+
+- 작업 기록에서 한 건을 삭제하거나 전체 기록을 지울 수 있습니다. 삭제된 기록으로는 이름을 복원할 수 없습니다. 파일과 폴더는 현재 상태로 남습니다.
+- 이름 변경 후 기기에 저장된 작업 기록에서 원래 이름으로 복원할 수 있습니다. 이름이 겹치거나 원본으로 확인할 수 없는 항목은 건너뜁니다.
+- 랜덤 뽑기에서 사진이나 파일을 골라 새 폴더에 숫자 이름의 복사본을 저장합니다. 복사가 끝나면 최종 이름을 붙입니다.
+- 폴더 선택 실패 시 작업 대상을 초기화합니다. 사진 필터에 TIFF와 DNG를 포함하고 작은 화면의 파일 목록 공간을 늘렸습니다.
 
 ## 1.1 변경 사항
 
@@ -28,7 +35,9 @@ APK 하나만 안드로이드 휴대폰에 다운로드해 설치하면 됩니�
 
 ## Android 설치 파일
 
-함께 제공한 `numberly-android.apk`는 개발용 Debug 서명 APK입니다. Android 휴대폰으로 파일을 옮겨 열고 설치합니다. 파일을 여는 앱에 대해 '알 수 없는 앱 설치' 허용이 필요할 수 있습니다. Android 네이티브 컴파일과 APK 서명 검증을 완료했습니다. 스토어 배포용 Release 서명은 포함하지 않았습니다. 실제 파일을 바꾸므로 처음에는 테스트용 폴더에서 사용하세요.
+v4 릴리스의 Android APK를 휴대폰에서 열어 설치하세요. Android 7.0 이상을 대상으로 하며, 이전 버전과 같은 Debug 서명을 사용합니다. 필요하면 파일을 연 앱의 ‘알 수 없는 앱 설치’를 허용해주세요.
+
+공개 릴리스는 `v4`, `v5`, `v6`처럼 한 번에 한 번호씩 올립니다. 릴리스에서 APK는 `넘버리v4.apk`, `넘버리v5.apk` 형식으로 표시합니다.
 
 ## 사용법
 

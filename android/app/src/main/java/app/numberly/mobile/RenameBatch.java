@@ -10,8 +10,15 @@ final class RenameBatch {
         final String id, name;
         final boolean directory, writable;
         final long size;
+        final String mime;
+        final boolean copyable;
         Document(String id, String name, boolean directory, boolean writable, long size) {
+            this(id, name, directory, writable, size, "", true);
+        }
+        Document(String id, String name, boolean directory, boolean writable, long size, String mime, boolean copyable) {
             this.id=id; this.name=name; this.directory=directory; this.writable=writable; this.size=size;
+            this.mime = mime;
+            this.copyable = copyable;
         }
     }
     static final class Item {
@@ -72,6 +79,6 @@ final class RenameBatch {
     private static String key(String name) { return name.toLowerCase(Locale.ROOT); }
     private static String suffix(String name, boolean directory) {
         int dot=name.lastIndexOf('.');
-        return !directory && dot>0 ? name.substring(dot) : "";
+        return !directory && dot>0 && dot<name.length()-1 ? name.substring(dot) : "";
     }
 }

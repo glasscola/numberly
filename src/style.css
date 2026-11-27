@@ -15,3 +15,24 @@ html,body,#app{height:100%;overflow:hidden;overscroll-behavior:none}
 dialog{overscroll-behavior:contain}.plan-list{contain:layout paint}dialog .pagination{margin:8px 0 14px}
 @media(min-width:800px){.shell{max-width:480px;height:100dvh;margin:0 auto;border-radius:0;padding-left:22px;padding-right:22px}.intro{padding:0}}
 @media(max-height:680px){.shell{gap:8px;padding-top:calc(6px + clamp(0px,env(safe-area-inset-top,0px),64px));padding-bottom:calc(6px + clamp(0px,env(safe-area-inset-bottom,0px),48px))}.intro{display:none}.brand>svg{width:34px;height:34px;padding:8px}.brand{font-size:18px}.brand small{display:none}.icon-btn{width:34px;height:34px}.card{padding:12px}.example{margin-top:7px}.digit-settings{margin-top:9px}.folder-picker{min-height:52px;padding:8px;margin-top:8px}.empty>svg,.empty p{display:none}.primary{min-height:44px}.action small{margin-top:5px}}
+.mode-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border-radius:13px;background:#ece9f6;flex-shrink:0}
+.mode-switch button{min-height:38px;border-radius:9px;background:transparent;color:#5e536f;font-size:12px;font-weight:650;padding:4px}
+.mode-switch button[aria-pressed=true]{color:#5135c8;background:#fff;box-shadow:0 1px 3px #2b185018}
+.draw-options{display:grid;grid-template-columns:1fr 1fr;align-content:start;gap:12px;margin-top:12px;overflow:auto;overscroll-behavior:contain}
+.draw-options label{display:flex;min-width:0;flex-direction:column;gap:5px;color:#514964;font-size:12px;font-weight:650}
+.draw-options select,.draw-options input{width:100%;height:44px;border:1px solid #ded8eb;background:#fff;border-radius:10px;padding:0 9px;color:#302644;font-size:16px}
+.draw-options p,.draw-options .text-btn{grid-column:1/-1;margin:0;font-size:12px;color:#67587e}
+.history-row{display:flex;width:100%;min-height:54px;flex-direction:column;align-items:flex-start;justify-content:center;border-radius:10px;background:#f7f5fc;color:#3d3152;margin:8px 0;padding:8px 12px;gap:3px;text-align:left}
+.history-row span{font-size:11px;color:#685d79}.result .text-btn{margin-left:8px;padding:5px 8px;color:#4d33be;background:#eee9ff;border-radius:7px;font-size:11px}
+.history-delete{width:100%;min-height:44px;margin-top:10px;border-radius:12px;background:#fff2f2;color:#a32942;font-size:13px;font-weight:650}
+.history-delete[hidden]{display:none}
+.history-delete-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.history-delete-actions .secondary,.history-delete-actions .history-delete{margin:0;min-height:44px}
+.history-delete.confirm{background:#a32942;color:#fff}
+@media(max-height:680px){.mode-switch button{min-height:32px}.draw-options{gap:8px;margin-top:8px}}
+@media(max-height:600px){
+ .shell{gap:6px}.card{padding:9px}.digit-settings{margin-top:5px}.example{margin-top:5px;padding:6px 8px;min-height:28px}
+ .files-card .folder-picker{min-height:44px;padding:6px;margin-top:5px}.folder-picker small{margin-top:3px}
+ .list-tools{margin:4px 0 1px}.pagination{padding-top:3px}.pagination button{height:26px}
+ .selection-footer{margin-top:3px;padding-top:6px}.action small{display:none}
+}
